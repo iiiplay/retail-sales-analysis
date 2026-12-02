@@ -1,0 +1,7 @@
+pandas>=3.0
+numpy>=2.0
+matplotlib>=3.10
+seaborn>=0.13
+ipykernel>=7.0
+nbconvert>=7.0
+reportlab>=4.0
